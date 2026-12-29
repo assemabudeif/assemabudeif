@@ -63,9 +63,9 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="assets/v2/tiqniq-mobile.svg" />
-  <img src="assets/v2/tiqniq.svg" alt="TIQNIQ.com client products: Yashfeen, B2B Partnership, Medical Center, deepfort Security, Luxe Laundry Lab, Seven Pets" width="100%" />
+  <img src="assets/v2/tiqniq.svg" alt="TIQNIQ.com client products: Yashfeen, B2B Partnership, Medical Center, Luxe Laundry Lab, Seven Pets" width="100%" />
 </picture>
-<p align="center"><a href="https://assemabudeif.com/projects/b2b-partnership"><img src="https://img.shields.io/badge/B2B_Partnership-167A9D?style=for-the-badge" alt="B2B Partnership" height="28" /></a> <a href="https://assemabudeif.com/projects/deepfort-security-app"><img src="https://img.shields.io/badge/deepfort-167A9D?style=for-the-badge" alt="deepfort" height="28" /></a> <a href="https://play.google.com/store/apps/details?id=tiqnia.luxe.laundry.labs"><img src="https://img.shields.io/badge/Luxe_Laundry-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" height="28" /></a> <a href="https://play.google.com/store/apps/details?id=com.tiqnia.sevenpets"><img src="https://img.shields.io/badge/Seven_Pets-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" height="28" /></a></p>
+<p align="center"><a href="https://assemabudeif.com/projects/b2b-partnership"><img src="https://img.shields.io/badge/B2B_Partnership-167A9D?style=for-the-badge" alt="B2B Partnership" height="28" /></a> <a href="https://play.google.com/store/apps/details?id=tiqnia.luxe.laundry.labs"><img src="https://img.shields.io/badge/Luxe_Laundry-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" height="28" /></a> <a href="https://play.google.com/store/apps/details?id=com.tiqnia.sevenpets"><img src="https://img.shields.io/badge/Seven_Pets-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" height="28" /></a></p>
 
 <details>
 <summary><b>More published work</b></summary>
