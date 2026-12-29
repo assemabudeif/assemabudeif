@@ -91,7 +91,7 @@
 ## 🛠 Tech stack
 
 <picture>
-  <source media="(max-width: 700px)" srcset="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,ts,laravel,php,django,py,mysql,postgres,supabase,firebase,git,androidstudio,apple&perline=4" />
+  <source media="(max-width: 700px)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart%2Creact%2Cnextjs%2Cts%2Claravel%2Cphp%2Cdjango%2Cpy%2Cmysql%2Cpostgres%2Csupabase%2Cfirebase%2Cgit%2Candroidstudio%2Capple&perline=4" />
   <img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,ts,laravel,php,django,py,mysql,postgres,supabase,firebase,git,androidstudio,apple&perline=8" alt="Flutter, Dart, React, Next.js, TypeScript, Laravel, PHP, Django, Python, MySQL, PostgreSQL, Supabase, Firebase, Git, Android Studio, Apple" />
 </picture>
 
