@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="374" viewBox="0 0 1200 374" role="img" aria-labelledby="t d">
+<title id="t">SAPTEC ERP</title><desc id="d">Enterprise product suite · Dec 2025–present. 14 enterprise apps across Flutter and React Native. POS, Approvals, Applications and Customer Portal built from scratch with Flutter and Riverpod; releases for Cash Van, Support, Recycling, Connect, CRM, HR Portal and School Portal.</desc>
+<style>
+.f{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;} .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;}
+.rise{opacity:0;animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards;}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.orb{animation:drift 14s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center;}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-30px,20px) scale(1.15)}}
+.shine{animation:shine 7s ease-in-out infinite;transform-box:fill-box;}
+@keyframes shine{0%{transform:translateX(-120%)}60%,100%{transform:translateX(220%)}}
+.pulse{animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center;}
+@keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+.float{animation:float 6s ease-in-out infinite;}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.draw{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 2.2s ease forwards .2s;}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070d1f"/><stop offset=".55" stop-color="#0d2140"/><stop offset="1" stop-color="#05303f"/></linearGradient>
+<linearGradient id="ac" x1="0" x2="1"><stop offset="0" stop-color="#54ddf2"/><stop offset="1" stop-color="#7aa8ff"/></linearGradient>
+<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b9e6ff" stroke-opacity=".05"/></pattern>
+<radialGradient id="rg1"><stop offset="0" stop-color="#54ddf2" stop-opacity=".22"/><stop offset="1" stop-color="#54ddf2" stop-opacity="0"/></radialGradient><radialGradient id="rg2"><stop offset="0" stop-color="#7aa8ff" stop-opacity=".18"/><stop offset="1" stop-color="#7aa8ff" stop-opacity="0"/></radialGradient>
+<filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="38"/></filter>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".45"/></filter>
+</defs>
+<clipPath id="cl"><rect width="1200" height="374.24" rx="26"/></clipPath><g clip-path="url(#cl)"><rect width="1200" height="374.24" fill="url(#bg)"/><rect width="1200" height="374.24" fill="url(#grid)"/><circle class="orb" cx="983.9999999999999" cy="74.848" r="157.1808" fill="url(#rg1)"/><circle class="orb" style="animation-duration:19s;animation-direction:alternate-reverse" cx="120.0" cy="355.528" r="134.7264" fill="url(#rg2)"/><rect class="shine" x="0" y="0" width="420.0" height="374.24" fill="url(#gl)"/></g><rect x=".75" y=".75" width="1198.5" height="372.74" rx="26" fill="none" stroke="#54ddf2" stroke-opacity=".28" stroke-width="1.5"/><g class="rise"><rect class="float" x="40" y="40" width="6" height="92" rx="3" fill="#54ddf2"/><rect x="62" y="40" width="92" height="92" rx="22.08" fill="url(#ac)"/><text class="f" x="108.0" y="104.39999999999999" font-size="51.52" font-weight="900" fill="#05223a" text-anchor="middle">S</text><text class="f" x="176" y="84.16" font-size="38" font-weight="800" fill="#fff">SAPTEC ERP</text><text class="f" x="176" y="114.75999999999999" font-size="18" font-weight="600" fill="#54ddf2">Enterprise product suite · Dec 2025–present</text><text class="f" x="40" y="170.0" font-size="19" font-weight="400" fill="#c6d6ea">14 enterprise apps across Flutter and React Native. POS, Approvals, Applications and Customer Portal built from</text>
+<text class="f" x="40" y="197.0" font-size="19" font-weight="400" fill="#c6d6ea">scratch with Flutter and Riverpod; releases for Cash Van, Support, Recycling, Connect, CRM, HR Portal and</text>
+<text class="f" x="40" y="224.0" font-size="19" font-weight="400" fill="#c6d6ea">School Portal.</text><rect x="40.0" y="254.7" width="87.0" height="31.5" rx="12.1" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/><text class="f" x="83.5" y="275.5" font-size="15" font-weight="600" fill="#e6f4ff" text-anchor="middle">Flutter</text>
+<rect x="137.0" y="254.7" width="96.0" height="31.5" rx="12.1" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/><text class="f" x="185.0" y="275.5" font-size="15" font-weight="600" fill="#e6f4ff" text-anchor="middle">Riverpod</text>
+<rect x="243.0" y="254.7" width="132.0" height="31.5" rx="12.1" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/><text class="f" x="309.0" y="275.5" font-size="15" font-weight="600" fill="#e6f4ff" text-anchor="middle">React Native</text>
+<rect x="385.0" y="254.7" width="105.0" height="31.5" rx="12.1" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/><text class="f" x="437.5" y="275.5" font-size="15" font-weight="600" fill="#e6f4ff" text-anchor="middle">REST APIs</text>
+<rect x="500.0" y="254.7" width="87.0" height="31.5" rx="12.1" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/><text class="f" x="543.5" y="275.5" font-size="15" font-weight="600" fill="#e6f4ff" text-anchor="middle">Barcode</text>
+<rect x="597.0" y="254.7" width="69.0" height="31.5" rx="12.1" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/><text class="f" x="631.5" y="275.5" font-size="15" font-weight="600" fill="#e6f4ff" text-anchor="middle">Tests</text><rect x="40.0" y="304.24" width="117.0" height="30" rx="15" fill="#0D96F6" fill-opacity=".16" stroke="#0D96F6" stroke-opacity=".7"/><circle cx="55.8" cy="319.24" r="4.8" fill="#0D96F6"/><text class="f" x="65.5" y="324.9" font-size="15" font-weight="700" fill="#fff">App Store</text><rect x="169.0" y="304.24" width="135.0" height="30" rx="15" fill="#34A853" fill-opacity=".16" stroke="#34A853" stroke-opacity=".7"/><circle cx="184.8" cy="319.24" r="4.8" fill="#34A853"/><text class="f" x="194.5" y="324.9" font-size="15" font-weight="700" fill="#fff">Google Play</text></g>
+</svg>
