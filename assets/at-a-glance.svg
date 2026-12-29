@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="t d">
+  <title id="t">At a glance</title>
+  <desc id="d">14 SAPTEC enterprise apps, 4 built from scratch, 14 App Store releases, 10 Google Play releases.</desc>
+  <style>
+    .f { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    .c { opacity: 0; animation: up .8s cubic-bezier(.2,.7,.2,1) forwards; }
+    .c2 { animation-delay: .15s; } .c3 { animation-delay: .3s; } .c4 { animation-delay: .45s; }
+    @keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    .bar { animation: grow 1.4s cubic-bezier(.2,.7,.2,1) .5s both; transform-box: fill-box; transform-origin: left; }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1730"/><stop offset="1" stop-color="#0a2a3c"/></linearGradient>
+    <linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#54ddf2"/><stop offset="1" stop-color="#7aa8ff"/></linearGradient>
+  </defs>
+  <g class="f">
+    <g class="c">
+      <rect x="2" y="2" width="282" height="166" rx="20" fill="url(#bg)" stroke="#54ddf2" stroke-opacity=".28"/>
+      <text x="28" y="74" font-size="52" font-weight="800" fill="#fff">14</text>
+      <text x="28" y="104" font-size="16" font-weight="700" fill="#bdefff">SAPTEC ERP apps</text>
+      <text x="28" y="128" font-size="13" fill="#9db4cf">Flutter and React Native</text>
+      <rect class="bar" x="28" y="146" width="230" height="4" rx="2" fill="url(#a)"/>
+    </g>
+    <g class="c c2">
+      <rect x="306" y="2" width="282" height="166" rx="20" fill="url(#bg)" stroke="#54ddf2" stroke-opacity=".28"/>
+      <text x="332" y="74" font-size="52" font-weight="800" fill="#fff">4</text>
+      <text x="332" y="104" font-size="16" font-weight="700" fill="#bdefff">Built from scratch</text>
+      <text x="332" y="128" font-size="13" fill="#9db4cf">POS · Approvals · Applications · Portal</text>
+      <rect class="bar" x="332" y="146" width="66" height="4" rx="2" fill="url(#a)"/>
+    </g>
+    <g class="c c3">
+      <rect x="610" y="2" width="282" height="166" rx="20" fill="url(#bg)" stroke="#7aa8ff" stroke-opacity=".3"/>
+      <text x="636" y="74" font-size="52" font-weight="800" fill="#fff">14</text>
+      <text x="636" y="104" font-size="16" font-weight="700" fill="#cfe0ff">App Store releases</text>
+      <text x="636" y="128" font-size="13" fill="#9db4cf">Xcode · App Store Connect</text>
+      <rect class="bar" x="636" y="146" width="230" height="4" rx="2" fill="url(#a)"/>
+    </g>
+    <g class="c c4">
+      <rect x="914" y="2" width="284" height="166" rx="20" fill="url(#bg)" stroke="#3ee0a1" stroke-opacity=".3"/>
+      <text x="940" y="74" font-size="52" font-weight="800" fill="#fff">10</text>
+      <text x="940" y="104" font-size="16" font-weight="700" fill="#c8f7e2">Google Play releases</text>
+      <text x="940" y="128" font-size="13" fill="#9db4cf">Flutter · Play Console</text>
+      <rect class="bar" x="940" y="146" width="164" height="4" rx="2" fill="#3ee0a1"/>
+    </g>
+  </g>
+</svg>
